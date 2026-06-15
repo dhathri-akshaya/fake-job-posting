@@ -1,0 +1,22 @@
+{
+    "admin": {
+        "password": "password123",
+        "name": "System Administrator"
+    },
+    "user": {
+        "password": "secure123",
+        "name": "Demo User"
+    },
+    "akshaya@gmail.com": {
+        "password": "123456",
+        "name": "akshaya"
+    },
+    "akshayaa@gmail.com": {
+        "password": "12345",
+        "name": "akshaya"
+    },
+    "datriakshaya@gmail.com": {
+        "password": "1234567",
+        "name": "datriakshaya"
+    }
+}
